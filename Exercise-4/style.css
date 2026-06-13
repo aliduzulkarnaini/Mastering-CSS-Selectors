@@ -1,0 +1,38 @@
+/* Group Selector */
+h2,
+p,
+button {
+    margin-bottom: 10px;
+}
+
+/* Button Styling */
+.btn {
+    background-color: darkblue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.btn:hover {
+    background-color: red;
+    transform: scale(1.05);
+}
+
+/* Input Styling */
+input {
+    border: 1px solid lightgray;
+    padding: 10px;
+}
+
+/* Focus Effect */
+input:focus {
+    border-color: blue;
+    outline: none;
+}
+
+/* ID Override */
+#user-name {
+    margin: 0;
+}

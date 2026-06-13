@@ -1,0 +1,15 @@
+.container li:nth-child(2) {
+    color: gray;
+}
+
+.container p:nth-of-type(2) {
+    background-color: lightyellow;
+}
+
+.container p {
+    line-height: 1.6;
+}
+
+p:first-of-type{
+    background-color: aqua;
+}
